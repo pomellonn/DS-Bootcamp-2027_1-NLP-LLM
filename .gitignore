@@ -1,0 +1,17 @@
+/data/
+/notebook_output/
+*.csv
+*.csv.*
+*.jsonl
+*.jsonl.gz
+*.zip
+*.pkl
+*.joblib
+*.npz
+*.npy
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.DS_Store
